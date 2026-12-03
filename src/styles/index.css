@@ -130,6 +130,8 @@ input,select,textarea{width:100%;background:var(--bg2);border:1px solid var(--ln
   .mt h3 { font-size: 1.35rem; }
   @media (min-width: 1024px) {
     .hero h1 {
-      font-size: clamp(3rem, 6vw, 6rem);
+      font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+      line-height: 1;
+      letter-spacing: -0.045em;
     }
 }
