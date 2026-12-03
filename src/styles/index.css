@@ -102,7 +102,7 @@ input,select,textarea{width:100%;background:var(--bg2);border:1px solid var(--ln
   }
   .hero-in { max-width: 100%; }
   .hero h1 {
-    font-size: clamp(2.35rem, 10.8vw, 4.15rem);
+    font-size: clamp(2.5rem, 7vw, 6rem);
     line-height: .98;
     letter-spacing: -.045em;
     max-width: 100%;
